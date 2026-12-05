@@ -17,6 +17,14 @@ plugins {
 
 val mcVersion = stonecutter.current.project
 
+fun String.resolveVersion(): String =
+    replace("{version}", mcVersion)
+        .replace("{mcVersion}", mcVersion)
+
+version = providers.gradleProperty("version")
+    .get()
+    .resolveVersion()
+
 val yamlParser = Yaml()
 
 fun parseYaml(f: File): Map<String, Any> {

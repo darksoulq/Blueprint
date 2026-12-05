@@ -2,7 +2,7 @@ name: Blueprint
 version: '${version}'
 
 main: com.github.darksoulq.blueprint.Blueprint
-api-version: '26.3'
+api-version: '{apiVersion}'
 load: POSTWORLD
 
 loader: com.github.darksoulq.blueprint.BlueprintLoader

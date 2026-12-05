@@ -2,7 +2,7 @@ abyssalLib:
   type: compileOnly
   group: io.github.darksoulq
   name: AbyssalLib
-  version: 2.5.0-mc.{version}-alpha.9
+  version: 2.5.0-mc.{version}-alpha.10
 faststats:
   type: compileOnly
   module: dev.faststats.metrics:bukkit:0.22.0
