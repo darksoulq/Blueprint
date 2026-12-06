@@ -79,7 +79,7 @@ object : ItemBehavior {
         val block = ctx.targetBlock() ?: return ActionResult.PASS
 
         player.sendMessage(MiniMessage.miniMessage().deserialize("<green>You struck a ${block.type}!</green>"))
-        return ActionResult.SUCCESS
+        return ActionResult.CANCEL
     }
 
     override fun onHit(source: LivingEntity, target: Entity): ActionResult {

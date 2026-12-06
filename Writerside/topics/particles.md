@@ -31,10 +31,10 @@ transformers:
 
 templates:
   fire_ring:
-    generator: "#my_circle"
-    renderer: "#my_flame"
+    generator: "#test:my_circle"
+    renderer: "#test:my_flame"
     transformers: 
-      - "#spin"
+      - "#test:spin"
     interval: 1
     duration: 100
 ```
